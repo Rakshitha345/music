@@ -1,0 +1,12 @@
+<h1>My Music Player</h1>
+<a href="{% url 'add_song' %}">Add New Song</a>
+<ul>
+  {% for song in songs %}
+    <li>
+      <strong>{{ song.title }}</strong> by {{ song.artist }}<br>
+      <audio controls>
+        <source src="{{ song.audio_file.url }}" type="audio/mpeg">
+      </audio>
+    </li>
+  {% endfor %}
+</ul>

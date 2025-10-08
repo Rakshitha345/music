@@ -1,0 +1,7 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.song_list, name='song_list'),
+    path('add/', views.add_song, name='add_song'),
+]
